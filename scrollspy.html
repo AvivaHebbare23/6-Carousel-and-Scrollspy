@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="scroll.css">
+</head>
+<body>
+    <nav id="navbar-example2" class="navbar bg-body-tertiary px-3 mb-3">
+        <a class="navbar-brand" href="#">Reptiles and Amphibians</a>
+        <ul class="nav nav-pills">
+            <li class="nav-item">
+                <a class="nav-link" href="#scrollspysnake">Snakes</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#scrollspylizard">Lizards</a>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button"
+                    aria-expanded="false">Amphibians</a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#scrollspyfrog">Frogs</a></li>
+                    <li><a class="dropdown-item" href="#scrollspysalamander">Salamanders</a></li>
+                    <!-- <li>
+                        <hr class="dropdown-divider">
+                    </li> -->
+                    <li><a class="dropdown-item" href="#scrollspynewt">Newts</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-root-margin="0px 0px -40%"
+        data-bs-smooth-scroll="true" class="scrollspy-example bg-body-tertiary p-3 rounded-2" tabindex="0">
+        <h4 id="scrollspysnake">Snakes</h4>
+        <p id="snake">Snakes are elongated limbless reptiles of the suborder Serpentes.[2] Cladistically squamates, snakes are ectothermic,
+        amniote vertebrates covered in overlapping scales much like other members of the group. Many species of snakes have
+        skulls with several more joints than their lizard ancestors and relatives, enabling them to swallow prey much larger
+        than their heads (cranial kinesis). To accommodate their narrow bodies, snakes' paired organs (such as kidneys) appear
+        one in front of the other instead of side by side, and most only have one functional lung. Some species retain a pelvic
+        girdle with a pair of vestigial claws on either side of the cloaca. Lizards have independently evolved elongate bodies
+        without limbs or with greatly reduced limbs at least twenty-five times via convergent evolution, leading to many
+        lineages of legless lizards.[3] These resemble snakes, but several common groups of legless lizards have eyelids and
+        external ears, which snakes lack, although this rule is not universal (see Amphisbaenia, Dibamidae, and Pygopodidae).</p>
+        <h4 id="scrollspylizard">Lizards</h4>
+        <p id="lizard">Lizard is the common name used for all squamate reptiles other than snakes (and to a lesser extent amphisbaenians),
+        encompassing over 7,000 species,[1] ranging across all continents except Antarctica, as well as most oceanic island
+        chains. The grouping is paraphyletic as some lizards are more closely related to snakes than they are to other lizards.
+        Lizards range in size from chameleons and geckos a few centimeters long to the 3-meter-long Komodo dragon.</p>
+        <h4 id="scrollspyfrog">Frogs</h4>
+        <p id="frog">A frog is any member of a diverse and largely semiaquatic group of short-bodied, tailless amphibian vertebrates
+        composing the order Anura[1] (coming from the Ancient Greek ἀνούρα, literally 'without tail'). Frog species with rough
+        skin texture due to wart-like parotoid glands tend to be called toads, but the distinction between frogs and toads is
+        informal and purely cosmetic, and does not reflect taxonomy or evolutionary history.</p>
+
+        <h4 id="scrollspysalamander">Salamanders</h4>
+        <p id="salamander">Salamanders are a group of amphibians typically characterized by their lizard-like appearance, with slender bodies,
+        blunt snouts, short limbs projecting at right angles to the body, and the presence of a tail in both larvae and adults.
+        All ten extant salamander families are grouped together under the order Urodela, the sole surviving order from the group
+        Caudata.[2] Urodela is a scientific Latin term based on the Ancient Greek οὐρά δήλη: ourà dēlē "conspicuous tail".
+        Caudata is the Latin for "tailed ones", from cauda: "tail".</p>
+
+        <h4 id="scrollspynewt">Newts</h4>
+        <p id="newt">A newt is a salamander in the subfamily Pleurodelinae. The terrestrial juvenile phase is called an eft. Unlike other
+        members of the family Salamandridae, newts are semiaquatic, alternating between aquatic and terrestrial habitats. Not
+        all aquatic salamanders are considered newts, however. More than 100 known species of newts are found in North America,
+        Europe, North Africa and Asia. Newts metamorphose through three distinct developmental life stages: aquatic larva,
+        terrestrial juvenile (eft), and adult. Adult newts have lizard-like bodies and return to the water every year to breed,
+        otherwise living in humid, cover-rich land habitats.</p>
+    </div>
+</body>
+</html>
