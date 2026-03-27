@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="ACPstyle.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://imgs.mongabay.com/wp-content/uploads/sites/20/2022/09/23065515/mugger-crocodile-chitwan-nepal-3.jpg"
+                    class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://www.wti.org.in/wp-content/uploads/2025/06/Gharil_basking_mid-channel-island_Gandak-river_Subrat-Behera_2-750x330.jpg"
+                    class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://www.treehugger.com/thmb/JklIx7Jp0Y3YVq5wkUyuE-1giWs=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/10-b2f827467d3c409285289b7cfa4b7c51.jpg"
+                    class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <nav id="navbar-example2" class="navbar bg-body-tertiary px-3 mb-3">
+        <a class="navbar-brand" href="#">Reptiles and Amphibians</a>
+        <ul class="nav nav-pills">
+            <li class="nav-item">
+                <a class="nav-link" href="#scrollspysnake">Snakes</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#scrollspylizard">Lizards</a>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button"
+                    aria-expanded="false">Amphibians</a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#scrollspyfrog">Frogs</a></li>
+                    <li><a class="dropdown-item" href="#scrollspysalamander">Salamanders</a></li>
+                    <!-- <li>
+                            <hr class="dropdown-divider">
+                        </li> -->
+                    <li><a class="dropdown-item" href="#scrollspycaecilians">Caecilians</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-root-margin="0px 0px -40%"
+        data-bs-smooth-scroll="true" class="scrollspy-example bg-body-tertiary p-3 rounded-2" tabindex="0">
+        <h4 id="scrollspysnake">Snakes</h4>
+        <p id="snake">Snakes are elongated limbless reptiles of the suborder Serpentes.[2] Cladistically squamates,
+            snakes
+            are ectothermic,
+            amniote vertebrates covered in overlapping scales much like other members of the group. Many species of
+            snakes
+            have
+            skulls with several more joints than their lizard ancestors and relatives, enabling them to swallow prey
+            much
+            larger
+            than their heads (cranial kinesis). To accommodate their narrow bodies, snakes' paired organs (such as
+            kidneys)
+            appear
+            one in front of the other instead of side by side, and most only have one functional lung. Some species
+            retain a
+            pelvic
+            girdle with a pair of vestigial claws on either side of the cloaca. Lizards have independently evolved
+            elongate
+            bodies
+            without limbs or with greatly reduced limbs at least twenty-five times via convergent evolution, leading to
+            many
+            lineages of legless lizards.[3] These resemble snakes, but several common groups of legless lizards have
+            eyelids
+            and
+            external ears, which snakes lack, although this rule is not universal (see Amphisbaenia, Dibamidae, and
+            Pygopodidae).</p>
+        <h4 id="scrollspylizard">Lizards</h4>
+        <p id="lizard">Lizard is the common name used for all squamate reptiles other than snakes (and to a lesser
+            extent
+            amphisbaenians),
+            encompassing over 7,000 species,[1] ranging across all continents except Antarctica, as well as most oceanic
+            island
+            chains. The grouping is paraphyletic as some lizards are more closely related to snakes than they are to
+            other
+            lizards.
+            Lizards range in size from chameleons and geckos a few centimeters long to the 3-meter-long Komodo dragon.
+        </p>
+        <h4 id="scrollspyfrog">Frogs</h4>
+        <p id="frog">A frog is any member of a diverse and largely semiaquatic group of short-bodied, tailless amphibian
+            vertebrates
+            composing the order Anura[1] (coming from the Ancient Greek ἀνούρα, literally 'without tail'). Frog species
+            with
+            rough
+            skin texture due to wart-like parotoid glands tend to be called toads, but the distinction between frogs and
+            toads is
+            informal and purely cosmetic, and does not reflect taxonomy or evolutionary history.</p>
+
+        <h4 id="scrollspysalamander">Salamanders</h4>
+        <p id="salamander">Salamanders are a group of amphibians typically characterized by their lizard-like
+            appearance,
+            with slender bodies,
+            blunt snouts, short limbs projecting at right angles to the body, and the presence of a tail in both larvae
+            and
+            adults.
+            All ten extant salamander families are grouped together under the order Urodela, the sole surviving order
+            from
+            the group
+            Caudata.[2] Urodela is a scientific Latin term based on the Ancient Greek οὐρά δήλη: ourà dēlē "conspicuous
+            tail".
+            Caudata is the Latin for "tailed ones", from cauda: "tail".</p>
+
+        <h4 id="scrollspynewt">Caecilians</h4>
+        <p id="caecilians">Caecilians are a group of limbless, worm-shaped or snake-shaped amphibians,
+            with either small eyes or no eyes, comprising the order Gymnophiona. They mostly live hidden in soil or in
+            streambeds,
+            making them some of the least familiar amphibians. Modern caecilians live in the tropics of South and
+            Central
+            America,
+            Africa, and southern Asia. Caecilians feed on small subterranean creatures, such as earthworms. The body is
+            noodle-like
+            and often dark in colour, and the skull is bullet-shaped and strongly built. Caecilian heads have several
+            unique
+            adaptations, such as fused skull and jaw bones, a two-part system of jaw muscles, and chemosensory tentacles
+            between the
+            eyes and nostrils. The skin is slimy, with ringlike markings or grooves, and in some species hides scales
+            underneath.[2]</p>
+    </div>
+</body>
+
+</html>
